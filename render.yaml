@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: radio-proxy
+    env: node
+    buildCommand: ""
+    startCommand: "node server.js"
+    plan: free
+    envVars: []
+    # FFmpeg build support
+    runtime: "node"
+    build:
+      packages:
+        - ffmpeg
